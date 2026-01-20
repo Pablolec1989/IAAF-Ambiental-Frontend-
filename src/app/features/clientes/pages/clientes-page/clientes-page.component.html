@@ -1,0 +1,21 @@
+<search-input
+  [initialValue]="searchTerm()"
+  (searchValue)="searchTerm.set($event)">
+</search-input>
+
+<app-pagination
+  [currentPage]="this.page()"
+  [hasNextPage]="this.hasNextPage()"
+  [hasPreviousPage]="this.hasPreviousPage()"
+  [totalCount]="this.totalCount()"
+  [pageSize]="this.pageSize()">
+</app-pagination>
+
+<clientes-list
+  [errorMessage]="clientesResource.error()"
+  [isLoading]="clientesResource.isLoading()"
+  [isEmpty]="clientesResource.hasValue()"
+  [clientesList]="clientesResource.value()?.items || []"
+  (deleteId)="onDelete($event)"
+  (sortChanged)="sortChanged($event)">
+</clientes-list>

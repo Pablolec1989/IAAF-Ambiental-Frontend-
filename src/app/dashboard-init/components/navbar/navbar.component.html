@@ -1,0 +1,37 @@
+<div class="navbar bg-base-100 shadow-sm">
+  <div class="navbar-start">
+
+    <a class="btn btn-ghost text-xl text-green-300" routerLink="/">
+      IIAF
+      <span class="text-green-500">| Ambiental</span>
+    </a>
+
+  </div>
+
+  <div class="navbar-center hidden lg:flex">
+    <ul class="menu menu-horizontal px-1">
+      <li>
+        <a
+          routerLink="/clientes"
+          class="btn btn-ghost"
+          routerLinkActive="text-secondary">Clientes</a>
+      </li>
+      <li>
+        <a
+          routerLink="/tipo-servicios"
+          class="btn btn-ghost"
+          routerLinkActive="text-secondary">Tipo de Servicios</a>
+      </li>
+    </ul>
+  </div>
+  <div class="navbar-end gap-4">
+
+    <a class="text-accent" routerLink="/admin">Admin Panel</a>
+
+    <button class="btn btn-sm btn-error">Salir
+    </button>
+
+    <a class="btn btnt-secondary" routerLink="/auth/login">Login</a>
+
+  </div>
+</div>

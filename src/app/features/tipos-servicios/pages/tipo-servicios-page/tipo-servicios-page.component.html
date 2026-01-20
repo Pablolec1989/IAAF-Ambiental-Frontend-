@@ -1,0 +1,24 @@
+<!-- Buscador -->
+<search-input
+  [initialValue]="searchTerm()"
+  (searchValue)="searchTerm.set($event)">
+</search-input>
+
+<!-- Paginacion -->
+    <app-pagination
+      [currentPage]="this.page()"
+      [totalCount]="this.totalCount()"
+      [pageSize]="this.pageSize()"
+      [hasPreviousPage]="this.hasPreviousPage()"
+      [hasNextPage]="this.hasNextPage()">
+    </app-pagination>
+
+<!-- Listado de items -->
+<tipo-servicios-list
+  [errorMessage]="tipoServicioResource.error()"
+  [isLoading]="tipoServicioResource.isLoading()"
+  [isEmpty]="tipoServicioResource.hasValue()"
+  [tipoServicios]="this.items()"
+  (deleteId)="onDelete($event)"
+  (sortChanged)="sortChanged($event)">
+</tipo-servicios-list>

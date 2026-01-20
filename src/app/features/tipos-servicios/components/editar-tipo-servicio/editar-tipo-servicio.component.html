@@ -1,0 +1,13 @@
+<h2>Editar TipoServicio</h2>
+
+@if (tipoServicioResource.hasValue()) {
+  <app-tipo-servicios-form
+    [tipoServicio]="tipoServicioResource.value()!"
+    (formPosting)="guardarCambios($event)"
+    [tituloPagina]="titulo()">
+  </app-tipo-servicios-form>
+
+}
+@else {
+  <p>Cargando datos del TipoServicio...</p>
+}
